@@ -1,4 +1,4 @@
-# potato
+# SvelteKit
 Youtube Liveのチャットコメントを吹き出しで表示するCSSです。
 
 ↓導入方法を解説した動画へのリンクです。
